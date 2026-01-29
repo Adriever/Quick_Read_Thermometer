@@ -32,8 +32,12 @@ digitalWrite(NORMAL, LOW);
 }
 else
 {
+void loop();
+{
 digitalWrite(HOT, HIGH);
-delay(1000);
+delay(500);
 digitalWrite(HOT, LOW);
+delay(500);
+}
 }
 }
